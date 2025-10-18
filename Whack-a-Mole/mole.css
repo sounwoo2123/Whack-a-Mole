@@ -1,0 +1,100 @@
+body {
+  text-align: center;
+  background: linear-gradient(135deg,#cce7ff,#fff7d6);
+  font-family: 'Noto Sans KR',sans-serif;
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+}
+
+.hidden { display:none; }
+
+h1 { margin: 8px 0; }
+
+.tit{
+  font-size: 80px;
+  font-family: "BBH Sans Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+#game {
+  width: 450px;
+  display: grid;
+  grid-template-columns: repeat(3,140px);
+  gap: 12px;
+  margin: 8px auto;
+}
+
+.hole {
+  width:140px;
+  height:140px;
+  background:#6b4a2f;
+  border-radius:12px;
+  position:relative;
+  overflow:hidden;
+  box-shadow: 0 6px 0 rgba(0,0,0,0.15);
+  cursor:pointer;
+}
+
+.mole {
+  width:120px;
+  height:120px;
+  background-image: url("mole.png");
+  background-size: cover;
+  background-position: center;
+  border-radius:50%;
+  position:absolute;
+  bottom:-120px;
+  left:10px;
+  transition: bottom 0.2s;
+}
+
+.mole.up { bottom:6px; }
+.mole.hit { transform: scale(0.9); transition: transform 0.08s; }
+
+#scoreboard { font-size:18px; margin-bottom:10px; }
+
+#time-input {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+#time-input input {
+  width: 50px;
+  text-align: center;
+  font-size: 22px;
+  margin-left: 5px;
+}
+
+#end-message {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  color: #ff0000;
+  font-weight: bold;
+}
+
+#high-score {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #007700;
+  font-weight: bold;
+}
+
+button {  font-size: 30px; padding:5px 40px; border:none; border-radius:8px; background:#ff6b35; color:white; cursor:pointer; }
+button:hover { transform: translateY(-1px); }
+
+#difficulty-selection {
+  margin: 10px 0;
+  font-size: 30px;
+}
+
+#difficulty-selection label {
+  margin: 0 5px;
+  cursor: pointer;
+}

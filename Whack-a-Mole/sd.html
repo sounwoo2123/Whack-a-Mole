@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>두더지 잡기 게임</title>
+  <link rel="stylesheet" href="\mole.css" />
+</head>
+<body>
+  <!-- 타이틀 화면 -->
+  <div id="title-screen">
+    <div class="tit">🐹 두더지 잡기! </div>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&display=swap');
+</style>
+    <!-- 난이도 선택 -->
+    <div id="difficulty-selection">
+      난이도 선택:
+      <label><input type="radio" name="difficulty" value="easy" checked> 느림</label>
+      <label><input type="radio" name="difficulty" value="normal"> 보통</label>
+      <label><input type="radio" name="difficulty" value="hard"> 빠름</label>
+    </div>
+
+         <div id="time-input">
+    플레이 시간: <input type="number" id="playTime" value="15" min="5" max="120"> 초
+  </div>
+    <button id="startBtn">게임 시작</button>
+    <div id="high-score"></div> <!-- 최고 점수 표시 -->
+  </div>
+
+
+  <!-- 게임 화면 -->
+  <div id="game-screen" class="hidden">
+    <div id="scoreboard">
+      ⏱ 남은 시간: <span id="time">15</span>초 &nbsp;&nbsp; 🎯 점수: <span id="score">0</span>
+    </div>
+    <div id="game">
+      <div class="hole"></div><div class="hole"></div><div class="hole"></div>
+      <div class="hole"></div><div class="hole"></div><div class="hole"></div>
+      <div class="hole"></div><div class="hole"></div><div class="hole"></div>
+    </div>
+    <!-- 종료 메시지 -->
+    <div id="end-message" class="hidden"></div>
+  </div>
+
+  <script src="S.JS"></script>
+</body>
+</html>
